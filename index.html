@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #ab2c78;
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 15px;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        form {
+            background: rgb(186, 144, 165);
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        input {
+            display: block;
+            margin: 10px auto;
+            padding: 10px;
+            width: 250px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #ab2c78;
+            color: rgb(0, 0, 0);
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ab2c78;
+        }
+
+        #mensagem {
+            margin-top: 15px;
+            color: rgb(115, 36, 98);
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 30px;
+            background-color: #ab2c78;
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cadastro de Usuário</h1>
+</header>
+
+<main>
+    <form id="formCadastro">
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="senha" id="senha" placeholder="senha" required>
+        <input type="cpf" id="senha" placeholder="cpf" required>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="mensagem"></div>
+</main>
+
+<footer>
+    <p>© 2026 - Sistema de Cadastro</p>
+</footer>
+
+<script>
+    document.getElementById("formCadastro").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.getElementById("mensagem").innerText = "Cadastro realizado com sucesso!";
+    });
+</script>
+
+</body>
+</html>
